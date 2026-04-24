@@ -9,9 +9,9 @@ const Footer = () => (
             <img src="/favicon.png" alt="FADYLUXE" className="w-7 h-7" loading="lazy" />
             <h3 className="font-display text-xl font-bold text-gradient-gold">FADYLUXE</h3>
           </div>
-          <p className="text-sm text-muted-foreground leading-relaxed">
+          <div><p className="text-sm text-muted-foreground leading-relaxed">
             Mode féminine moderne inspirée de l'élégance africaine. Robes, tops, sacs et accessoires d'exception, parfums de qualite.
-          </p>
+          </p></div>
         </div>
         <div>
           <h4 className="font-semibold text-foreground mb-3 text-sm uppercase tracking-wider">Boutique</h4>
